@@ -1,0 +1,1 @@
+Game will require the use of the "Enjin Wallet" app to connect account to the account.
